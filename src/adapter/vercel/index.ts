@@ -4,4 +4,5 @@
  */
 
 export { handle } from './handler'
+export type { NextHandlerContext } from './handler'
 export { getConnInfo } from './conninfo'
